@@ -4,6 +4,46 @@ Download the latest version from **[Releases](https://github.com/amarchanttv/bra
 
 ## Patch notes
 
+### v0.0.97
+
+```
+Ahora sí estamos live
+
+Nuevo personaje
+- PAPA PATO se une
+
+Páginas de personajes nuevas
+- Cada personaje tiene su página: quién es, sus barras de vida, velocidad, poder y alcance, cada habilidad con su video, y cómo jugarlo y cómo jugar en su contra
+- Toca el nombre de una habilidad en el texto y te lleva a ella
+- Con < y > arriba a la derecha pasas al siguiente personaje sin volver al menú
+- Boneaparte tiene una página por forma, con sus propias barras
+
+Balance
+- Todos llenan la barra de espíritu más rápido al pegar (antes nadie llegaba a la ulti)
+- Los pesados llenan el espíritu un poco más rápido: 0.75 → 0.85
+- Boneaparte: mismo ritmo de espíritu en las dos formas
+- Boneaparte con sables recibe más daño: x1.3 al sacarlos, hasta x1.5 en los huesos
+- Boneaparte con sables: su guardia se rompe mucho más rápido
+- Boneaparte: CAVALRY CHARGE ya no sigue corriendo contra alguien que bloquea
+- Boxer: HEARTBREAKER bloqueado gasta más la guardia
+- Te Banco: X BREW bloqueado gasta más la guardia
+
+CPU
+- Ya no se queda temblando en el lugar contra Sushiman
+- Sushiman elige el agarre según lo que haces: si te alejas te persigue, si pegas de lejos te atrapa igual
+- Contra Sushiman ya no retroceden tanto, saltan para salir
+
+Arreglos
+- La ulti de Sir Peckalot ya no se ve como una mancha azul en el acercamiento
+- Si te botan por la espalda ya no caes con la cabeza hacia quien te pegó
+- En el celular, los especiales con abajo-atrás salen siempre (fallaban más del lado izquierdo)
+- JUGAR EN LÍNEA ya no muestra SIN CONEXIÓN por un momento al entrar
+
+Otros
+- En el celular los controles se vuelven transparentes si no los tocas, y desaparecen en los menús
+- Los nombres de usuario ahora son únicos: si alguien ya tenía el tuyo, el juego te pide otro
+```
+
 ### v0.0.96
 
 ```
@@ -60,73 +100,4 @@ CPU
 - Contra Sushiman ya no salta cada vez que se acerca (se comía todos los cabezazos)
 - Sushiman agarra a quien camina hacia él y tira golpes para que lo bloqueen
 - Sir Peckalot lanza hechizos el doble de seguido y ya no se queda guardando maná sin hacer nada
-```
-
-### v0.0.94
-
-```
-Le patch du français et de l'équilibrage
-
-Balance
-
-Boxer
-- Jab: 25% más rápido, daño 6 → 5
-- Straight: 13% más rápido, daño 10 → 9
-- Uppercut: 8% más rápido, daño 15 → 14
-- Low Jab: 25% más rápido, daño 5 → 4
-- Shin Hook: 14% más rápido, daño 8 → 7
-- Rising Uppercut: daño 14 → 13
-
-Ejecusaurio
-- Claw Jab: 25% más lento, daño 6 → 7
-- Lunge: 13% más lento, daño 10 → 11
-- Swipe: 25% más lento, daño 15 → 19
-- Quarterly Poke: 25% más lento, daño 5 → 6
-- Downsizing Sweep: 14% más lento, daño 8 → 9
-- Hostile Takeover: 20% más lento, daño 14 → 16
-
-Te Banco
-- Tag Flick: 25% más lento
-- Kick: 13% más lento
-- Teabag Whip: 17% más lento, daño 15 → 14
-- Low Steep: 25% más lento
-- Spill Sweep: 14% más lento
-- Boiling Point: 20% más lento, daño 14 → 13
-
-La Claudia
-- Shovel Poke: 25% más lento, daño 6 → 7
-- Shovel Slam: 17% más lento, daño 15 → 18
-- Dig In: 25% más lento, daño 5 → 6
-- Excavator: 20% más lento, daño 14 → 16
-
-Lagartula
-- Claw Jab: 25% más rápido, daño 6 → 5
-- Blood Rake: 13% más rápido, daño 10 → 9
-- Low Claw: 25% más rápido, daño 5 → 4
-- Ankle Rake: 14% más rápido, daño 8 → 7
-
-Onak
-- Front Kick: 13% más rápido, daño 10 → 11
-- Double Axe Handle: 8% más lento, daño 15 → 17
-- Shin Kick: 14% más rápido, daño 8 → 9
-- Leg Sweep: 40% más lento, daño 14 → 16
-
-Boneaparte
-- Si conecta dos especiales distintos seguidos en el mismo combo, el segundo hace 45% más daño
-
-CPU
-- Boneaparte con espadas a veces se queda abajo después de ENVOL y remata con MOULINET o PIROUETTE
-
-Arreglos
-- Ya no se puede empujar caminando a un rival que está en el suelo: La Claudia lo usaba para un loop infinito contra el muro de su definitiva
-- Patiend ahora cae de espaldas
-- En el teléfono, la pantalla de inicio dice TOCA PARA EMPEZAR
-- En el pase, las líneas bajo los premios ya no tapan los nombres
-
-Otros
-- Nuevo idioma disponible: francés
-
-Diario
-- Nuevo modo: KAIJU. Eres el gigante del día contra rivales al azar, cada uno más difícil y sin recuperar vida
-- Las tarjetas para compartir ahora muestran tu ícono y tu nombre arriba
 ```
