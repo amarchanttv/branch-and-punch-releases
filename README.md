@@ -4,7 +4,7 @@ Download the latest version from **[Releases](https://github.com/amarchanttv/bra
 
 ## Patch notes
 
-### v0.0.97
+### v0.0.98
 
 ```
 Ahora sí estamos live
@@ -42,6 +42,10 @@ Arreglos
 Otros
 - En el celular los controles se vuelven transparentes si no los tocas, y desaparecen en los menús
 - Los nombres de usuario ahora son únicos: si alguien ya tenía el tuyo, el juego te pide otro
+
+Pase de enero
+- Nuevo flare: FUEGOS ARTIFICIALES
+- Ícono del mes: VERANO
 ```
 
 ### v0.0.96
